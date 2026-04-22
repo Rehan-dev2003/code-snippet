@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <!-- code snippets -->
+
+    snippet 1
+
+    <!-- <!DOCTYPE html>
+    <html>
+    <head>
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+        <script>
+            $(document).ready(function () {
+                $("h1").hover(
+                    function () {
+                        $(this).css(
+                            "color",
+                            "blue"
+                        );
+                    }
+                );
+            });
+        </script>
+    </head>
+    <body>
+        <h1>Including jQuery via CDN</h1>
+    </body>
+</html> -->
+
+
+    snippet 2
+
+    <!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple jQuery Selectors Example</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script>
+        $(document).ready(function() {
+            
+            $("p").css("color", "blue"); 
+            
+            $("#unique").css("background-color", "yellow");
+            
+            $(".highlight").css("font-weight", "bold");
+            
+            $("input[name='email']").val("example@example.com");
+        });
+    </script>
+</head>
+<body>
+    <h1>Simple jQuery Selectors Example</h1>
+    <p>This is the first paragraph.</p>
+    <p class="highlight">This paragraph has the class "highlight".</p>
+    <p>This is another paragraph.</p>
+    <div id="unique">This div has the ID "unique".</div>
+    <input type="text" name="email" placeholder="Enter your email">
+</body>
+</html> -->
+
+    snippet 3
+
+    <!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>jQuery Functionality Example</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script>
+        $(document).ready(function() {
+            $("#hideButton").click(function() {
+                $("p").hide();
+            });
+
+            $("#showButton").click(function() {
+                $("p").show();
+            });
+
+            $("#toggleDiv").click(function() {
+                $(this).toggleClass("highlight");
+            });
+        });
+    </script>
+    <style>
+        .highlight {
+            background-color: rgb(173, 137, 208);
+        }
+    </style>
+</head>
+<body>
+    <h1>jQuery Functionality Example</h1>
+    <p>This is the first paragraph.</p>
+    <p>This is another paragraph.</p>
+    <button id="hideButton">Hide Paragraphs</button>
+    <button id="showButton">Show Paragraphs</button>
+    <div id="toggleDiv" style="margin-top: 20px; padding: 10px; border: 1px solid black;">
+        Click me to toggle background color
+    </div>
+</body>
+</html> -->
+
+    snippet 4
+
+    <!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>jQuery $ Alias Example</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script>
+        $(document).ready(function() {
+            $("#changeTextButton").click(function() {
+                $("p").text("The text has been changed!");
+            });
+
+            $("#toggleButton").click(function() {
+                $("p").toggle();
+            });
+        });
+    </script>
+    <style>
+        p {
+            font-size: 16px; 
+            color: blue;
+        }
+    </style>
+</head>
+<body>
+    <h1>jQuery $ Alias Example</h1>
+    <p>This is a paragraph.</p>
+    <button id="changeTextButton">Change Text</button>
+    <button id="toggleButton">Toggle Visibility</button>
+</body>
+</html> -->
+
+
+    snippet 5
+
+    <!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ID Selector Example</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script>
+        $(document).ready(function() {
+            $("#myElement").css("background-color", "yellow");
+        });
+    </script>
+</head>
+<body>
+    <div id="myElement">This is a div with ID "myElement".</div>
+</body>
+</html> -->
+
+    snippet 6
+
+    <!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class Selector Example</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script>
+        $(document).ready(function() {
+            $(".myClass").css({
+                "color": "red",
+                "font-weight": "bold"
+            });
+        });
+    </script>
+</head>
+<body>
+    <h1>Class Selector Example</h1>
+    <p class="myClass">This is a paragraph with class "myClass".</p>
+    <div class="myClass">This is a div with class "myClass".</div>
+    <p>This is a paragraph without the class "myClass".</p>
+</body>
+</html> -->
+
+
+</body>
+
+</html>
